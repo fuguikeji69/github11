@@ -4,8 +4,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-    <title>兴盛国际娱乐</title>
-    <meta name="description" content="兴盛国际娱乐">
+    <title>喜相逢</title>
+    <meta name="description" content="喜相逢">
     <meta name="theme-color" content="#070c18">
     <meta name="format-detection" content="telephone=no">
     <meta name="apple-mobile-web-app-capable" content="yes">
@@ -364,7 +364,7 @@
         .intro-brand img {
             width: 34vw;
             max-width: 150px;
-            border-radius: 50%;
+            border-radius: 0;
             border: 1px solid var(--line-strong);
             box-shadow: 0 0 46px rgba(86, 150, 255, .28);
             animation: breathe 4.6s ease-in-out infinite;
@@ -620,32 +620,34 @@
             position: relative;
             width: 100px;
             height: 100px;
-            border-radius: 50%;
+            border-radius: 0;
         }
 
         .avatar-ring::before {
             content: '';
             position: absolute;
             inset: 0;
-            border-radius: 50%;
-            background: conic-gradient(from 0deg, rgba(180, 220, 255, .08), var(--gold-2), var(--gold-3), rgba(180, 220, 255, .08), var(--gold-2));
-            animation: spin 9s linear infinite;
+            border-radius: 0;
+            /* 方形框不做旋转：方环转起来四角会甩出边界，看起来就是一块蓝色方块在转 */
+            background: linear-gradient(135deg, var(--gold-2) 0%, rgba(180, 220, 255, .35) 30%, var(--gold-3) 62%, var(--gold-2) 100%);
+            animation: none;
         }
 
         .avatar-ring::after {
             content: '';
             position: absolute;
             inset: 3px;
-            border-radius: 50%;
+            border-radius: 0;
             background: var(--bg);
         }
 
         .avatar-ring img {
             position: absolute;
             inset: 4px;
-            width: auto;
-            height: auto;
-            border-radius: 50%;
+            /* auto 会让图片按原始尺寸铺开，四边内缩就失效、右边和下边会顶出画框 */
+            width: calc(100% - 8px);
+            height: calc(100% - 8px);
+            border-radius: 0;
             object-fit: cover;
             z-index: 1;
         }
@@ -1204,12 +1206,12 @@
         <div class="intro-brand"><img src="icons/wucai.jpg" alt=""></div>
         <span class="intro-ring"></span>
         <div class="intro-word">
-            <span class="intro-char">兴</span>
-            <span class="intro-char">盛</span>
-            <span class="intro-char">国</span>
-            <span class="intro-char">际</span>
-            <span class="intro-char">娱</span>
-            <span class="intro-char">乐</span>
+            <span class="intro-char">喜</span>
+            <span class="intro-char">相</span>
+            <span class="intro-char">逢</span>
+            <span class="intro-char">欢</span>
+            <span class="intro-char">迎</span>
+            <span class="intro-char">你</span>
         </div>
         <div class="intro-gate">
             <span class="gate-dot"></span>
@@ -1269,7 +1271,7 @@
     <!-- ===== 电脑端提示 ===== -->
     <div class="desktop-message" id="desktopMessage">
         <div class="desktop-card">
-            <img src="icons/wucai.jpg" alt="兴盛国际娱乐" class="logo">
+            <img src="icons/wucai.jpg" alt="喜相逢" class="logo">
             <h2>请使用手机访问本页面</h2>
             <p>此导航页专为移动设备优化，请在手机浏览器中打开。</p>
             <button class="btn" id="forceMobile">继续在电脑上浏览</button>
@@ -1296,16 +1298,16 @@
         <header class="hero">
             <div class="avatar-wrap">
                 <div class="avatar-ring">
-                    <img src="icons/wucai.jpg" alt="兴盛国际娱乐">
+                    <img src="icons/wucai.jpg" alt="喜相逢">
                 </div>
             </div>
-            <h1 class="brand">兴盛国际娱乐</h1>
-            <p class="slogan">十年 · 信誉常在</p>
+            <h1 class="brand">喜相逢</h1>
+            <p class="slogan">十二年 · 信誉常在</p>
 
             <div class="room-card reveal" style="--d:.06s">
                 <span class="room-label">房间号</span>
-                <b class="room-value">779977</b>
-                <button class="room-copy" data-copy="779977" aria-label="复制房间号" title="复制房间号">
+                <b class="room-value">273293</b>
+                <button class="room-copy" data-copy="273293" aria-label="复制房间号" title="复制房间号">
                     <svg class="icon"><use href="#i-copy" /></svg>
                 </button>
             </div>
@@ -1317,11 +1319,11 @@
             <div class="notice-viewport">
                 <div class="notice-track">
                     <div class="notice-half">
-                        <span class="notice-item">欢迎来到兴盛国际娱乐 · 房间号 779977</span>
+                        <span class="notice-item">欢迎来到喜相逢 · GT138与名爵房间号统一为 273293</span>
                         <span class="notice-item">请认准本页官方入口，谨防仿冒域名</span>
                     </div>
                     <div class="notice-half" aria-hidden="true">
-                        <span class="notice-item">欢迎来到兴盛国际娱乐 · 房间号 779977</span>
+                        <span class="notice-item">欢迎来到喜相逢 · GT138与名爵房间号统一为 273293</span>
                         <span class="notice-item">请认准本页官方入口，谨防仿冒域名</span>
                     </div>
                 </div>
@@ -1329,7 +1331,7 @@
         </div>
 
         <div class="sec-head reveal">
-            <h2>GT138 ✿ 房间号 779977</h2>
+            <h2>GT138 ✿ 房间号 273293</h2>
         </div>
 
         <div class="nav-container">
@@ -1369,10 +1371,51 @@
                 <svg class="icon entry-arrow"><use href="#i-chevron" /></svg>
             </a>
         </div>
+<div class="sec-head reveal">
+            <h2>名爵 ✿ 房间号 273293</h2>
+        </div>
+
+        <div class="nav-container">
+            <a href="tzmjxz.html" class="entry reveal" style="--d:.04s">
+                <div class="entry-top">
+                    <span class="entry-icon"><svg class="icon"><use href="#i-android" /></svg></span>
+                    <span class="entry-idx">01</span>
+                </div>
+                <span class="entry-title">安卓下载</span>
+                <svg class="icon entry-arrow"><use href="#i-chevron" /></svg>
+            </a>
+
+            <a href="https://bv02.cc/mjpg1xz.html" class="entry reveal" style="--d:.1s">
+                <div class="entry-top">
+                    <span class="entry-icon"><svg class="icon"><use href="#i-apple" /></svg></span>
+                    <span class="entry-idx">02</span>
+                </div>
+                <span class="entry-title">苹果下载</span>
+                <svg class="icon entry-arrow"><use href="#i-chevron" /></svg>
+            </a>
+
+            <a href="https://mjweb217.xyz/" class="entry reveal" style="--d:.16s">
+                <div class="entry-top">
+                    <span class="entry-icon"><svg class="icon"><use href="#i-globe" /></svg></span>
+                    <span class="entry-idx">03</span>
+                </div>
+                <span class="entry-title">网页登录</span>
+                <svg class="icon entry-arrow"><use href="#i-chevron" /></svg>
+            </a>
+
+            <a href="https://mjbot.vip/" class="entry reveal" style="--d:.22s">
+                <div class="entry-top">
+                    <span class="entry-icon"><svg class="icon"><use href="#i-download" /></svg></span>
+                    <span class="entry-idx">04</span>
+                </div>
+                <span class="entry-title">官方下载</span>
+                <svg class="icon entry-arrow"><use href="#i-chevron" /></svg>
+            </a>
+        </div>
 
         <footer>
             <div class="foot-line"><span class="mark"></span></div>
-            <p>© 2026 兴盛国际娱乐</p>
+            <p>© 2026 喜相逢</p>
         </footer>
     </div>
 
